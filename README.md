@@ -45,6 +45,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/jainilDesai/Leetcode/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0128-longest-consecutive-sequence](https://github.com/jainilDesai/Leetcode/tree/master/0128-longest-consecutive-sequence) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/jainilDesai/Leetcode/tree/master/0153-find-minimum-in-rotated-sorted-array) |
+| [0212-word-search-ii](https://github.com/jainilDesai/Leetcode/tree/master/0212-word-search-ii) |
 | [0217-contains-duplicate](https://github.com/jainilDesai/Leetcode/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/jainilDesai/Leetcode/tree/master/0219-contains-duplicate-ii) |
 | [0238-product-of-array-except-self](https://github.com/jainilDesai/Leetcode/tree/master/0238-product-of-array-except-self) |
@@ -87,6 +88,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0125-valid-palindrome](https://github.com/jainilDesai/Leetcode/tree/master/0125-valid-palindrome) |
 | [0208-implement-trie-prefix-tree](https://github.com/jainilDesai/Leetcode/tree/master/0208-implement-trie-prefix-tree) |
 | [0211-design-add-and-search-words-data-structure](https://github.com/jainilDesai/Leetcode/tree/master/0211-design-add-and-search-words-data-structure) |
+| [0212-word-search-ii](https://github.com/jainilDesai/Leetcode/tree/master/0212-word-search-ii) |
 | [0242-valid-anagram](https://github.com/jainilDesai/Leetcode/tree/master/0242-valid-anagram) |
 | [0424-longest-repeating-character-replacement](https://github.com/jainilDesai/Leetcode/tree/master/0424-longest-repeating-character-replacement) |
 ## Dynamic Programming
@@ -149,6 +151,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0014-longest-common-prefix](https://github.com/jainilDesai/Leetcode/tree/master/0014-longest-common-prefix) |
 | [0208-implement-trie-prefix-tree](https://github.com/jainilDesai/Leetcode/tree/master/0208-implement-trie-prefix-tree) |
 | [0211-design-add-and-search-words-data-structure](https://github.com/jainilDesai/Leetcode/tree/master/0211-design-add-and-search-words-data-structure) |
+| [0212-word-search-ii](https://github.com/jainilDesai/Leetcode/tree/master/0212-word-search-ii) |
 ## Doubly-Linked List
 |  |
 | ------- |
@@ -260,8 +263,10 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 |  |
 | ------- |
 | [0079-word-search](https://github.com/jainilDesai/Leetcode/tree/master/0079-word-search) |
+| [0212-word-search-ii](https://github.com/jainilDesai/Leetcode/tree/master/0212-word-search-ii) |
 ## Matrix
 |  |
 | ------- |
 | [0079-word-search](https://github.com/jainilDesai/Leetcode/tree/master/0079-word-search) |
+| [0212-word-search-ii](https://github.com/jainilDesai/Leetcode/tree/master/0212-word-search-ii) |
 <!---LeetCode Topics End-->
