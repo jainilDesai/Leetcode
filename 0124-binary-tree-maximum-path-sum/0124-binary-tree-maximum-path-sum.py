@@ -12,10 +12,9 @@ class Solution:
             if not root:
                 return 0
             
-            leftSum = dfs(root.left)
-            rightSum = dfs(root.right)
-            leftSum = max(0, leftSum)
-            rightSum = max(0, rightSum)
+            leftSum = max(0,dfs(root.left))
+            rightSum = max(0,dfs(root.right))
+            
 
             res[0] = max(res[0], root.val + leftSum + rightSum)
 
