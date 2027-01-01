@@ -6,7 +6,6 @@ class Solution:
         heap = []
         for key, val in counter.items():
             heapq.heappush(heap, (val, key))
-        heap_sorted = []
-        while heap:
-            heap_sorted.append(heapq.heappop(heap))
-        return [item[1] for item in heap_sorted[-k:]]
+            if len(heap) > k:
+                heapq.heappop(heap)
+        return [item[1] for item in heap]
