@@ -2,10 +2,16 @@ import heapq
 from collections import Counter
 class Solution:
     def topKFrequent(self, nums: list[int], k: int) -> list[int]:
-        counter = Counter(nums)
-        heap = []
+        counter = {}
+        buckets = [[] for i in range(len(nums) + 1)]
+        for n in nums:
+            counter[n] = 1 + counter.get(n, 0)
         for key, val in counter.items():
-            heapq.heappush(heap, (val, key))
-            if len(heap) > k:
-                heapq.heappop(heap)
-        return [item[1] for item in heap]
+            buckets[val].append(key)
+        
+        res = []
+        for bucket in range(len(buckets) - 1, 0, -1):
+            for n in buckets[bucket]:
+                res.append(n)
+                if len(res) == k:
+                    return res
