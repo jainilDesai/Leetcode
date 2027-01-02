@@ -14,8 +14,10 @@ class MedianFinder:
             heapq.heappush(self.small, -heapq.heappop(self.large))
 
     def findMedian(self) -> float:
+        # if small heap is bigger then return first element from it
         if len(self.small) > len(self.large):
             return float(-self.small[0])
+        # if both heaps are equal then return their average
         return float(-self.small[0] + self.large[0]) / 2
         
 
